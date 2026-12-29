@@ -1,5 +1,5 @@
 # aws-secure-ec2-setup
-Experiência de lab, levantando e configurando uma estrutura EC2, permitindo o acesso pela porta 20 (SSH)
+Experiência de lab, levantando e configurando uma estrutura EC2, permitindo o acesso pela porta 22 (SSH)
 
 # Provisionamento de Instância EC2 Segura em VPC Customizada na AWS
 
